@@ -1,5 +1,5 @@
 {% set name = "nyxus" %}
-{% set version = "0.12.1" %}
+{% set version = "0.13.0" %}
 
 package:
   name: {{ name|lower }}
@@ -7,11 +7,11 @@ package:
 
 source:
   url: https://github.com/PolusAI/{{ name }}/archive/refs/tags/v{{ version }}.tar.gz
-  sha256: c4e19bbc485e298b370c09320f2441778999f85a75ae0300bd8590b089c988cc
+  sha256: 955d41e612b1289e79e34e1b56bdb3b37abb5cbcc94e3f536bdf34c38aac1fd7
   patches:
     - 0000-win_2022.patch
 build:
-  number: 1
+  number: 0
   skip: true  # [py<38 or cuda_compiler_version == "11.2"]
   missing_dso_whitelist:
     - '*/nvcuda.dll'   # [win]
